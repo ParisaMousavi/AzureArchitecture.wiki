@@ -1,2 +1,2 @@
 Welcome to the AzureArchitecture wiki!
-Testing Webhook
+Testing Webhook :-)
